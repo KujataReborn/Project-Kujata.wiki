@@ -64,7 +64,7 @@
 * Brenner
 ### Treasures of Aht Urghan
 * Besieged
-* Assault
+* [Assault](https://github.com/KujataReborn/Project-Kujata/wiki/Assault)
 * Nyzul Isle Investigation
 * Salvage
 * Einherjar
